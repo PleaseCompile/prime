@@ -1,0 +1,442 @@
+[
+  {
+    "id": 1,
+    "title": "วิกฤตฝุ่น PM 2.5 ครั้งใหญ่",
+    "description": "กรุงเทพฯ และหลายจังหวัดในภาคเหนือเผชิญปัญหาฝุ่น PM 2.5 เกินค่ามาตรฐานอย่างหนัก ประชาชนเริ่มป่วยด้วยโรคทางเดินหายใจจำนวนมาก มีการเรียกร้องให้รัฐบาลแก้ไขโดยด่วน",
+    "choices": [
+      {
+        "id": "A",
+        "text": "สั่งหยุดเรียน-หยุดงาน 5 วัน พร้อมแจกหน้ากาก N95",
+        "effects": { "economy": -10, "qualityOfLife": 10, "environment": 5, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ออกกฎหมายห้ามเผาป่าเด็ดขาด ปรับหนัก",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 15, "inequality": -5, "stability": -5 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยเป็นธรรมชาติ ขอให้ประชาชนดูแลตัวเอง",
+        "effects": { "economy": 0, "qualityOfLife": -15, "environment": -10, "inequality": 10, "stability": -10 }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "โครงการเงินดิจิทัล 10,000 บาท",
+    "description": "พรรคการเมืองฝ่ายค้านเสนอโครงการแจกเงินดิจิทัล 10,000 บาท ให้ประชาชนทุกคน อ้างว่าจะกระตุ้นเศรษฐกิจ แต่ฝ่ายค้านวิจารณ์ว่าจะทำให้หนี้สาธารณะพุ่ง",
+    "choices": [
+      {
+        "id": "A",
+        "text": "เห็นด้วย รีบผ่านงบประมาณทันที",
+        "effects": { "economy": 10, "qualityOfLife": 15, "environment": 0, "inequality": -10, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "แจกเฉพาะผู้มีรายได้น้อย 5,000 บาท",
+        "effects": { "economy": 5, "qualityOfLife": 10, "environment": 0, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "C",
+        "text": "ไม่เห็นด้วย เก็บไว้พัฒนาโครงสร้างพื้นฐานดีกว่า",
+        "effects": { "economy": -5, "qualityOfLife": -10, "environment": 10, "inequality": -5, "stability": -5 }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "น้ำท่วมภาคใต้หนัก",
+    "description": "ฝนตกหนักต่อเนื่องทำให้หลายจังหวัดในภาคใต้น้ำท่วมสูง ประชาชนกว่าแสนคนได้รับผลกระทบ ต้องการความช่วยเหลือเร่งด่วนด้านอาหาร น้ำดื่ม และที่พักพิง",
+    "choices": [
+      {
+        "id": "A",
+        "text": "จัดสรรงบฉุกเฉิน 5 หมื่นล้าน ช่วยเหลือเต็มที่",
+        "effects": { "economy": -15, "qualityOfLife": 15, "environment": 0, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "ขอรับบริจาคจากภาคเอกชนและประชาชน",
+        "effects": { "economy": 0, "qualityOfLife": 5, "environment": 0, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ให้ท้องถิ่นจัดการเอง รัฐไม่มีงบ",
+        "effects": { "economy": 5, "qualityOfLife": -15, "environment": 0, "inequality": -10, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "บริษัทยักษ์ใหญ่ขอสร้างโรงงาน",
+    "description": "บริษัทเทคโนโลยียักษ์ใหญ่จากต่างชาติขอลงทุนสร้างโรงงานผลิตชิปในไทย มูลค่า 5 แสนล้านบาท แต่ต้องใช้น้ำและไฟฟ้าจำนวนมาก อาจกระทบสิ่งแวดล้อม",
+    "choices": [
+      {
+        "id": "A",
+        "text": "รับเลย! มอบสิทธิพิเศษภาษี 10 ปี",
+        "effects": { "economy": 20, "qualityOfLife": -5, "environment": -15, "inequality": -5, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "รับ แต่ต้องมีมาตรการรักษาสิ่งแวดล้อมเข้มงวด",
+        "effects": { "economy": 10, "qualityOfLife": 0, "environment": -5, "inequality": 0, "stability": 10 }
+      },
+      {
+        "id": "C",
+        "text": "ปฏิเสธ ไม่เอาโรงงานกินไฟกินน้ำ",
+        "effects": { "economy": -10, "qualityOfLife": 5, "environment": 10, "inequality": 5, "stability": -5 }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "ขบวนการประท้วงเรียกร้องประชาธิปไตย",
+    "description": "กลุ่มนักศึกษาและประชาชนรวมตัวประท้วงเรียกร้องการปฏิรูปสถาบันและรัฐธรรมนูญใหม่ การชุมนุมยืดเยื้อมาหลายสัปดาห์ เริ่มมีเหตุปะทะกับเจ้าหน้าที่",
+    "choices": [
+      {
+        "id": "A",
+        "text": "เปิดเจรจา รับฟังข้อเรียกร้อง",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 0, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "ใช้กฎหมายเข้มงวด สลายการชุมนุม",
+        "effects": { "economy": -10, "qualityOfLife": -10, "environment": 0, "inequality": -15, "stability": -15 }
+      },
+      {
+        "id": "C",
+        "text": "นิ่งเฉย ปล่อยให้เวลาเยียวยา",
+        "effects": { "economy": -15, "qualityOfLife": -5, "environment": 0, "inequality": -5, "stability": -10 }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "ราคาพลังงานพุ่งสูง",
+    "description": "ราคาน้ำมันและก๊าซธรรมชาติในตลาดโลกพุ่งสูงเป็นประวัติการณ์ ทำให้ค่าไฟฟ้าและค่าโดยสารปรับตัวสูงขึ้น ประชาชนบ่นว่าค่าครองชีพแพง",
+    "choices": [
+      {
+        "id": "A",
+        "text": "อุดหนุนราคาน้ำมัน ลดภาษีให้",
+        "effects": { "economy": -15, "qualityOfLife": 15, "environment": -10, "inequality": 5, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ให้เงินช่วยเหลือผู้มีรายได้น้อยเท่านั้น",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 0, "inequality": 10, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยตามตลาด ส่งเสริมรถไฟฟ้า",
+        "effects": { "economy": 5, "qualityOfLife": -10, "environment": 15, "inequality": -5, "stability": -5 }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "ข่าวทุจริตรัฐบาลระดับใหญ่",
+    "description": "สื่อมวลชนเปิดโปงขบวนการทุจริตจัดซื้ออุปกรณ์การแพทย์มูลค่าหมื่นล้าน มีชื่อของรัฐมนตรีในคณะรัฐมนตรีของคุณเกี่ยวข้อง ประชาชนโกรธแค้น",
+    "choices": [
+      {
+        "id": "A",
+        "text": "สั่งสอบจริงจัง เอาผิดถึงที่สุด",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 0, "inequality": 10, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "ปฏิเสธความรู้ ให้รัฐมนตรีลาออก",
+        "effects": { "economy": 0, "qualityOfLife": 0, "environment": 0, "inequality": 5, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ปกป้องพวกพ้อง โต้แย้งสื่อ",
+        "effects": { "economy": 0, "qualityOfLife": -5, "environment": 0, "inequality": -15, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "วิกฤตการเงินโลก",
+    "description": "ธนาคารใหญ่ในสหรัฐฯ และยุโรปล้มละลาย ตลาดหุ้นทั่วโลกร่วงหนัก นักลงทุนต่างชาติถอนเงินออกจากตลาดเกิดใหม่ รวมถึงไทย",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ใช้เงินสำรองระหว่างประเทศกู้เงิน",
+        "effects": { "economy": -20, "qualityOfLife": -5, "environment": 0, "inequality": -10, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ลดดอกเบี้ย กระตุ้นเศรษฐกิจ",
+        "effects": { "economy": -10, "qualityOfLife": 0, "environment": 0, "inequality": -5, "stability": 0 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยตามธรรมชาติ รอวิกฤตผ่านไป",
+        "effects": { "economy": -25, "qualityOfLife": -15, "environment": 0, "inequality": -15, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "ภัยแล้งครั้งรุนแรง",
+    "description": "ฝนไม่ตกต่อเนื่อง 3 เดือน แหล่งน้ำธรรมชาติแห้งขอด ชาวนาเดือดร้อนหนัก อาจสูญเสียผลผลิตทั้งปี ข้าวราคาอาจพุ่ง",
+    "choices": [
+      {
+        "id": "A",
+        "text": "แจกเงินช่วยเหลือชาวนาทันที",
+        "effects": { "economy": -10, "qualityOfLife": 10, "environment": -5, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "สั่งกรมชลประทานเร่งแก้ไข",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 5, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "บอกให้ชาวนาปลูกพืชทนแล้ง",
+        "effects": { "economy": 0, "qualityOfLife": -10, "environment": -10, "inequality": -10, "stability": -10 }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "การศึกษาไทยตกต่ำ",
+    "description": "ผลสอบ PISA ล่าสุดเผยนักเรียนไทยทำคะแนนต่ำกว่าค่าเฉลี่ยโลกทุกวิชา ผู้ปกครองเรียกร้องให้ปฏิรูปการศึกษาโดยด่วน",
+    "choices": [
+      {
+        "id": "A",
+        "text": "เพิ่มงบการศึกษา ปรับหลักสูตรใหม่",
+        "effects": { "economy": -10, "qualityOfLife": 15, "environment": 0, "inequality": 10, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ส่งครูไปอบรมต่างประเทศ",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 0, "inequality": 5, "stability": 0 }
+      },
+      {
+        "id": "C",
+        "text": "บอกว่าคะแนนไม่สำคัญ",
+        "effects": { "economy": 0, "qualityOfLife": -10, "environment": 0, "inequality": -10, "stability": -5 }
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "การท่องเที่ยวฟื้นตัว",
+    "description": "หลังโควิด-19 คลี่คลาย นักท่องเที่ยวต่างชาติเริ่มกลับมาไทยจำนวนมาก ธุรกิจท่องเที่ยวฟื้นตัว แต่เกิดปัญหาขยะและมลพิษตามแหล่งท่องเที่ยว",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ส่งเสริมการท่องเที่ยวเต็มที่",
+        "effects": { "economy": 20, "qualityOfLife": 5, "environment": -15, "inequality": -5, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ท่องเที่ยวควบคู่ดูแลสิ่งแวดล้อม",
+        "effects": { "economy": 10, "qualityOfLife": 10, "environment": 5, "inequality": 0, "stability": 10 }
+      },
+      {
+        "id": "C",
+        "text": "จำกัดนักท่องเที่ยว รักษาธรรมชาติ",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 15, "inequality": 5, "stability": 5 }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "แรงงานต่างด้าวล้นประเทศ",
+    "description": "แรงงานต่างด้าวจากประเทศเพื่อนบ้านหลั่งไหลเข้ามาทำงานในไทยจำนวนมาก ทั้งถูกกฎหมายและผิดกฎหมาย เกิดปัญหาความมั่นคงและแรงงานไทยตกงาน",
+    "choices": [
+      {
+        "id": "A",
+        "text": "เปิด MOU รับแรงงานถูกกฎหมาย",
+        "effects": { "economy": 10, "qualityOfLife": -5, "environment": 0, "inequality": -10, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "ส่งตัวกลับประเทศทั้งหมด",
+        "effects": { "economy": -15, "qualityOfLife": 0, "environment": 0, "inequality": 5, "stability": -10 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยไปตามระเบียบ",
+        "effects": { "economy": 5, "qualityOfLife": -10, "environment": 0, "inequality": -15, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "สงครามการค้าโลก",
+    "description": "มหาอำนาจทางเศรษฐกิจทำสงครามการค้ากัน ประเทศไทยถูกผลกระทบจากภาษีนำเข้าสินค้าส่งออกหลัก ต้องหาตลาดใหม่ด่วน",
+    "choices": [
+      {
+        "id": "A",
+        "text": "เจรจาทางการทูตเร่งด่วน",
+        "effects": { "economy": -5, "qualityOfLife": 0, "environment": 0, "inequality": 0, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "หันไปค้าขายกับประเทศอื่น",
+        "effects": { "economy": 5, "qualityOfLife": -5, "environment": 0, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "กระตุ้นบริโภคในประเทศ",
+        "effects": { "economy": -10, "qualityOfLife": 5, "environment": 0, "inequality": 5, "stability": 5 }
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "โรคระบาดใหม่ระบาด",
+    "description": "พบไวรัสแปลกใหม่ระบาดในเอเชียตะวันออกเฉียงใต้ ยังไม่มีวัคซีนรักษา ต้องเตรียมพร้อมรับมือก่อนจะลุกลาม",
+    "choices": [
+      {
+        "id": "A",
+        "text": "สั่งล็อกดาวน์ทันที ปิดพรมแดน",
+        "effects": { "economy": -20, "qualityOfLife": 10, "environment": 0, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "เฝ้าระวังเข้มงวด ไม่ล็อกดาวน์",
+        "effects": { "economy": -5, "qualityOfLife": -5, "environment": 0, "inequality": 0, "stability": 0 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยไปตามธรรมชาติ",
+        "effects": { "economy": 0, "qualityOfLife": -20, "environment": 0, "inequality": -10, "stability": -20 }
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "คดีความระหว่างประเทศ",
+    "description": "ประเทศเพื่อนบ้านฟ้องไทยต่อศาลโลกกรณีพิพาทดินแดนชายแดน ถ้าแพ้คดีอาจสูญเสียดินแดนบริเวณชายแดนจำนวนมาก",
+    "choices": [
+      {
+        "id": "A",
+        "text": "จ้างทนายระดับโลกสู้คดี",
+        "effects": { "economy": -10, "qualityOfLife": 0, "environment": 0, "inequality": 0, "stability": 15 }
+      },
+      {
+        "id": "B",
+        "text": "เจรจาประนีประนอม",
+        "effects": { "economy": -5, "qualityOfLife": 0, "environment": 0, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ไม่สนใจ ปล่อยให้แพ้คดี",
+        "effects": { "economy": 0, "qualityOfLife": -5, "environment": 0, "inequality": 0, "stability": -25 }
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "เทคโนโลยี AI มาแรง",
+    "description": "AI กำลังเปลี่ยนโลกการทำงาน หลายอาชีพเสี่ยงถูกแทนที่ ต้องตัดสินใจว่าจะปรับตัวอย่างไร",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ลงทุนหนักด้าน AI และดิจิทัล",
+        "effects": { "economy": 10, "qualityOfLife": -5, "environment": 0, "inequality": -10, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "อบรมแรงงานให้ทำงานกับ AI",
+        "effects": { "economy": -5, "qualityOfLife": 5, "environment": 0, "inequality": 5, "stability": 10 }
+      },
+      {
+        "id": "C",
+        "text": "ห้ามใช้ AI ปกป้องงานคน",
+        "effects": { "economy": -15, "qualityOfLife": 0, "environment": 0, "inequality": -5, "stability": -10 }
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "วิกฤตที่อยู่อาศัย",
+    "description": "ราคาบ้านและคอนโดพุ่งสูงเกินเอื้อม คนรุ่นใหม่ไม่มีโอกาสมีบ้านเป็นของตัวเอง เกิดขบวนการเรียกร้องบ้านมือ",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ควบคุมราคาที่ดิน สร้างบ้านประชาชน",
+        "effects": { "economy": -10, "qualityOfLife": 15, "environment": 5, "inequality": 15, "stability": 10 }
+      },
+      {
+        "id": "B",
+        "text": "ให้สินเชื่อดอกเบี้ยต่ำ",
+        "effects": { "economy": -5, "qualityOfLife": 10, "environment": 0, "inequality": 5, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ปล่อยตามตลาด",
+        "effects": { "economy": 5, "qualityOfLife": -15, "environment": 0, "inequality": -15, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "ขยะพลาสติกล้นเมือง",
+    "description": "ปัญหาขยะพลาสติกในทะเลและในเมืองรุนแรงขึ้น นักท่องเที่ยวต่างชาติวิจารณ์ ต้องหามาตรการจัดการ",
+    "choices": [
+      {
+        "id": "A",
+        "text": "ห้ามพลาสติกใช้ครั้งเดียวทันที",
+        "effects": { "economy": -10, "qualityOfLife": 5, "environment": 20, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "ค่อยๆ ลดใช้พลาสติก",
+        "effects": { "economy": -5, "qualityOfLife": 0, "environment": 10, "inequality": 0, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "บอกว่าไม่ใช่ปัญหาใหญ่",
+        "effects": { "economy": 0, "qualityOfLife": -5, "environment": -20, "inequality": 0, "stability": -10 }
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "กองทัพขอเพิ่มงบประมาณ",
+    "description": "กองทัพขอเพิ่มงบประมาณกลาโหม 20% เพื่อซื้ออาวุธใหม่และเพิ่มกำลังพล อ้างว่าเพื่อความมั่นคง",
+    "choices": [
+      {
+        "id": "A",
+        "text": "อนุมัติตามที่ขอ",
+        "effects": { "economy": -15, "qualityOfLife": -5, "environment": 0, "inequality": -10, "stability": 15 }
+      },
+      {
+        "id": "B",
+        "text": "อนุมัติครึ่งเดียว",
+        "effects": { "economy": -5, "qualityOfLife": 0, "environment": 0, "inequality": -5, "stability": 5 }
+      },
+      {
+        "id": "C",
+        "text": "ปฏิเสธ ให้ไปพัฒนาประเทศ",
+        "effects": { "economy": 10, "qualityOfLife": 5, "environment": 0, "inequality": 5, "stability": -15 }
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "วันสุดท้ายของวาระ",
+    "description": "คุณอยู่ในวันสุดท้ายของวาระการดำรงตำแหน่ง ถ้าค่าพลังทั้งหมดยังดีอยู่ คุณจะได้รับการเลือกตั้งอีกสมัย",
+    "choices": [
+      {
+        "id": "A",
+        "text": "หาเสียงหนัก สัญญาลดภาษี",
+        "effects": { "economy": -10, "qualityOfLife": 10, "environment": 0, "inequality": 5, "stability": 5 }
+      },
+      {
+        "id": "B",
+        "text": "โชว์ผลงานที่ผ่านมา",
+        "effects": { "economy": 0, "qualityOfLife": 0, "environment": 0, "inequality": 0, "stability": 10 }
+      },
+      {
+        "id": "C",
+        "text": "ไม่ทำอะไร พักผ่อน",
+        "effects": { "economy": 0, "qualityOfLife": 0, "environment": 0, "inequality": 0, "stability": -5 }
+      }
+    ]
+  }
+]

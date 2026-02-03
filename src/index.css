@@ -1,0 +1,308 @@
+/* Pixel Art Font - Press Start 2P for headers, VT323 for body */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Pixel spacing */
+    --pixel: 4px;
+
+    /* Shadows */
+    --shadow-sm: 2px 2px 0;
+    --shadow-md: 4px 4px 0;
+    --shadow-lg: 6px 6px 0;
+
+    /* Border radius - minimal for pixel look */
+    --radius-pixel: 0px;
+    --radius-sm: 2px;
+    --radius-md: 4px;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+
+  html {
+    font-family: 'Noto Sans Thai', 'VT323', monospace;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  /* Pixel font for headings */
+  h1,
+  h2,
+  h3,
+  .pixel-font {
+    font-family: 'Press Start 2P', 'Noto Sans Thai', cursive;
+    line-height: 1.4;
+  }
+}
+
+@layer components {
+
+  /* Pixel Card */
+  .pixel-card {
+    border-width: 4px;
+    border-style: solid;
+    image-rendering: pixelated;
+  }
+
+  /* Pixel Button */
+  .pixel-btn {
+    border-width: 4px;
+    border-style: solid;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.05s ease;
+    position: relative;
+    image-rendering: pixelated;
+  }
+
+  .pixel-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: -4px;
+    bottom: -4px;
+    z-index: -1;
+  }
+
+  .pixel-btn:active {
+    transform: translate(4px, 4px);
+  }
+
+  .pixel-btn:active::before {
+    display: none;
+  }
+
+  /* Pixel Progress Bar */
+  .pixel-progress {
+    border-width: 3px;
+    border-style: solid;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .pixel-progress-fill {
+    height: 100%;
+    transition: width 0.2s steps(5);
+    image-rendering: pixelated;
+  }
+
+  /* Pixel Border */
+  .pixel-border {
+    border-width: 4px;
+    border-style: solid;
+  }
+
+  .pixel-border-thick {
+    border-width: 6px;
+    border-style: solid;
+  }
+
+  /* Scanline effect for retro feel */
+  .scanlines::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(0deg,
+        transparent,
+        transparent 2px,
+        rgba(0, 0, 0, 0.03) 2px,
+        rgba(0, 0, 0, 0.03) 4px);
+    pointer-events: none;
+    z-index: 10;
+  }
+
+  /* Pixel corners */
+  .pixel-corners {
+    clip-path: polygon(4px 0%,
+        calc(100% - 4px) 0%,
+        100% 4px,
+        100% calc(100% - 4px),
+        calc(100% - 4px) 100%,
+        4px 100%,
+        0% calc(100% - 4px),
+        0% 4px);
+  }
+
+  /* Dotted border pattern */
+  .pixel-dotted {
+    background-image:
+      radial-gradient(circle, currentColor 1px, transparent 1px);
+    background-size: 4px 4px;
+  }
+
+  /* Checkerboard pattern */
+  .pixel-checker {
+    background-image:
+      linear-gradient(45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%),
+      linear-gradient(-45deg, rgba(0, 0, 0, 0.1) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, rgba(0, 0, 0, 0.1) 75%),
+      linear-gradient(-45deg, transparent 75%, rgba(0, 0, 0, 0.1) 75%);
+    background-size: 8px 8px;
+    background-position: 0 0, 0 4px, 4px -4px, -4px 0px;
+  }
+
+  /* Grid pattern */
+  .pixel-grid {
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+    background-size: 8px 8px;
+  }
+
+  /* Glitch effect for neon theme */
+  .glitch {
+    position: relative;
+  }
+
+  .glitch::before,
+  .glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .glitch::before {
+    animation: glitch-1 0.3s infinite linear alternate-reverse;
+    color: #FF006E;
+    clip-path: polygon(0 0, 100% 0, 100% 35%, 0 35%);
+  }
+
+  .glitch::after {
+    animation: glitch-2 0.3s infinite linear alternate-reverse;
+    color: #00FFFF;
+    clip-path: polygon(0 65%, 100% 65%, 100% 100%, 0 100%);
+  }
+
+  @keyframes glitch-1 {
+    0% {
+      transform: translateX(0);
+    }
+
+    20% {
+      transform: translateX(-2px);
+    }
+
+    40% {
+      transform: translateX(2px);
+    }
+
+    60% {
+      transform: translateX(-1px);
+    }
+
+    80% {
+      transform: translateX(1px);
+    }
+
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes glitch-2 {
+    0% {
+      transform: translateX(0);
+    }
+
+    20% {
+      transform: translateX(2px);
+    }
+
+    40% {
+      transform: translateX(-2px);
+    }
+
+    60% {
+      transform: translateX(1px);
+    }
+
+    80% {
+      transform: translateX(-1px);
+    }
+
+    100% {
+      transform: translateX(0);
+    }
+  }
+
+  /* Floating animation */
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-4px);
+    }
+  }
+
+  .animate-float {
+    animation: float 2s ease-in-out infinite;
+  }
+
+  /* Pulse glow for neon theme */
+  @keyframes pulse-glow {
+
+    0%,
+    100% {
+      box-shadow: 0 0 5px currentColor;
+    }
+
+    50% {
+      box-shadow: 0 0 20px currentColor, 0 0 40px currentColor;
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+}
+
+/* Custom Scrollbar - Pixel Style */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2C2416;
+  border: 2px solid #8B7355;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4A574;
+  border: 2px solid #8B7355;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E6C875;
+}
+
+/* Selection color */
+::selection {
+  background: #D4A574;
+  color: #2C2416;
+}
